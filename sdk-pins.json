@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "repository": "https://github.com/sp00nznet/ps3recomp",
+  "pins": {
+    "sdk": {
+      "commit": "e85647a33ce5f9391788f0e3f52ab395a7fe6a89",
+      "path": "third_party/ps3recomp"
+    }
+  }
+}

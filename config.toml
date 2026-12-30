@@ -1,0 +1,51 @@
+# Hyperdimension Neptunia (BLUS30701) -- project reference configuration.
+#
+# Reference only: neither the build nor the runtime reads this file. Paths are
+# relative to the repository root, and none of the files they name are tracked.
+
+[game]
+title = "Hyperdimension Neptunia"
+title_id = "BLUS30701"
+region = "USA"
+category = "DG"            # disc game
+app_version = "01.00"
+min_system_version = "03.5500"
+
+[input]
+elf_path = "work/EBOOT.elf"               # decrypted PPU ELF
+sfo_path = "game/PS3_GAME/PARAM.SFO"
+vfs_root = "game"                         # directory containing PS3_GAME
+
+[output]
+ppu_dir = "work/recompiled"               # CMake: RECOMP_DIR
+spu_dir = "work/spu_lifted"               # CMake: SPU_DIR
+
+# Firmware libraries the executable imports. All are answered by HLE.
+[modules]
+cellAudio           = "hle"
+cellFont            = "hle"
+cellFontFT          = "hle"
+cellGame            = "hle"
+cellGcmSys          = "hle"
+cellJpgDec          = "hle"
+cellL10n            = "hle"
+cellNetCtl          = "hle"
+cellOskExtUtility   = "hle"
+cellPhotoDecodeUtil = "hle"
+cellPhotoImportUtil = "hle"
+cellPngDec          = "hle"
+cellSaveData        = "hle"
+cellSpurs           = "hle"
+cellSync            = "hle"
+cellSysmodule       = "hle"
+cellSysutil         = "hle"
+sceNp               = "hle"
+sceNpTrophy         = "hle"
+sysPrxForUser       = "hle"
+sys_fs              = "hle"               # cellFs
+sys_io              = "hle"               # cellPad, cellKb, cellMouse
+sys_net             = "hle"
+
+[graphics]
+# Selected at configure time: PS3RECOMP_RSX_BAISER and PS3RECOMP_BAISER_DIR.
+backend = "baiser"

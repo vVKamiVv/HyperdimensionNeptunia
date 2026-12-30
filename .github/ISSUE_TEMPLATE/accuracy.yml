@@ -1,0 +1,34 @@
+name: Differs from the original
+description: Visual, audio, or gameplay behavior differs from the PS3 original.
+labels: ["accuracy"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Please **never attach game files, keys, lifted code, or captures** containing game data.
+  - type: textarea
+    id: where
+    attributes:
+      label: Where it happens
+      description: Screen, scene, or menu where the difference appears.
+    validations:
+      required: true
+  - type: textarea
+    id: diff
+    attributes:
+      label: Original vs this port
+      description: What happens on PS3 (or RPCS3) compared with this port.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      placeholder: main (commit hash)
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Comparison screenshots
+      description: Side-by-side images if helpful.
